@@ -44,7 +44,7 @@ A graduation project combining resilient infrastructure with automated incident 
 
 | Project | What it is |
 |---|---|
-| [Universal AI Workforce](https://github.com/UKNJHB/universal-ai-workforce) | An AI-focused project exploring practical automation. |
+| [Universal AI Workforce](https://github.com/UKNJHB/universal-ai-workforce) | Evidence-driven multi-agent research, planning, and human-governed execution. [Live demo](https://udify.app/workflow/CB6tdUgB3DI8Lu1l). |
 | [Smart Medical Center Network](https://github.com/UKNJHB/SMC-Cisco-Project) | A healthcare network infrastructure design using Cisco Packet Tracer. |
 | [Python Projects](https://github.com/UKNJHB/my-python-projects) | Python learning projects and exercises. |
 | [Password Generator](https://github.com/UKNJHB/password-generator-) | A small Python project for generating random passwords. |
