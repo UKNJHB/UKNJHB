@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+  <title id="title">Badre Ben Rabbar</title>
+  <desc id="desc">Cybersecurity, infrastructure, automation, and applied AI</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#0a2630" stroke-width="1" opacity=".48"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1000" height="330" fill="#02070b"/>
+  <rect width="1000" height="330" fill="url(#grid)"/>
+  <path d="M18 0h964v330H18L0 312V18z" fill="none" stroke="#00d9ff" stroke-width="2"/>
+  <path d="M18 0v30h964" fill="none" stroke="#00d9ff" stroke-width="2"/>
+  <rect x="20" y="2" width="960" height="28" fill="#04141b"/>
+  <text x="38" y="21" fill="#00d9ff" font-family="monospace" font-size="13" letter-spacing="2">SYS://UKNJHB // NODE:MOROCCO</text>
+  <circle cx="745" cy="15" r="5" fill="#25d366" filter="url(#glow)"/>
+  <text x="762" y="20" fill="#8a9ba8" font-family="monospace" font-size="12" letter-spacing="1">SECURE SYSTEMS ONLINE</text>
+  <text x="42" y="79" fill="#37d87b" font-family="monospace" font-size="16">$ whoami</text>
+  <text x="40" y="150" fill="#00d9ff" opacity=".55" font-family="monospace" font-weight="700" font-size="54" letter-spacing="1">BADRE BEN RABBAR</text>
+  <text x="44" y="147" fill="#e7f7ff" font-family="monospace" font-weight="700" font-size="54" letter-spacing="1" filter="url(#glow)">BADRE BEN RABBAR</text>
+  <text x="44" y="203" fill="#00d9ff" font-family="monospace" font-size="17">&gt;&gt;</text>
+  <text x="75" y="203" fill="#c0cbd2" font-family="monospace" font-size="17">cybersecurity analyst · pentester · infrastructure technician</text>
+  <text x="44" y="231" fill="#00d9ff" font-family="monospace" font-size="17">&gt;&gt;</text>
+  <text x="75" y="231" fill="#c0cbd2" font-family="monospace" font-size="17">building secure systems, automation, and applied AI</text>
+  <text x="44" y="276" fill="#37d87b" font-family="monospace" font-size="16">$</text>
+  <rect x="61" y="261" width="10" height="18" rx="1" fill="#00d9ff" filter="url(#glow)"/>
+  <text x="862" y="310" fill="#526573" font-family="monospace" font-size="11" letter-spacing="2">PROFILE // 01</text>
+</svg>
